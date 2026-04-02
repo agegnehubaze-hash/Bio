@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bazezew Agegnehu Portfolio</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html, body{
+height:100%;
+}
+
+body{
+font-family: Arial, sans-serif;
+background: linear-gradient(120deg,#00416A,#799F0C);
+line-height:1.6;
+}
+
+/* Header */
+header{
+background:linear-gradient(90deg,#00416A,#799F0C);
+color:white;
+text-align:center;
+padding:40px 20px;
+}
+
+header h1{
+font-size:36px;
+color:cyan;
+animation: glowText 3s infinite alternate;
+}
+
+header p{
+font-size:18px;
+}
+
+/* Navigation */
+nav{
+background:#222;
+text-align:center;
+padding:15px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:0 15px;
+font-weight:bold;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#00ffff;
+}
+
+/* Sections */
+section{
+background:white;
+padding:25px;
+margin:20px auto;
+max-width:900px;
+border-radius:8px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+section:hover{
+transform:translateY(-5px);
+}
+
+h2{
+margin-bottom:10px;
+border-bottom:2px solid #ddd;
+padding-bottom:5px;
+}
+
+/* Button */
+.button-box{
+margin-top:10px;
+}
+
+.button-box input{
+display:none;
+}
+
+.button-box label{
+background:#00416A;
+color:white;
+padding:10px 18px;
+border-radius:5px;
+cursor:pointer;
+display:inline-block;
+transition:0.3s;
+}
+
+.button-box label:hover{
+background:#0066cc;
+transform:scale(1.05);
+}
+
+.message{
+display:none;
+margin-top:10px;
+color:#1a5276;
+font-weight:bold;
+}
+
+.button-box input:checked ~ .message{
+display:block;
+}
+
+/* Footer */
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:30px;
+}
+
+/* Profile Image */
+.profile-img{
+width:200px;
+height:200px;
+border-radius:50%;
+object-fit:cover;
+border:4px solid #1877F2;
+margin:20px auto;
+display:block;
+animation: glow 3s infinite alternate;
+}
+.project-img{
+  width:200px;
+  height:150px;
+}
+/* About Image Animation (FIXED) */
+.about-img{
+animation: slideRight 3s ease-in-out infinite alternate;
+}
+
+@keyframes slideRight{
+0%{
+transform: translateX(-100px);
+opacity:0.5;
+}
+100%{
+transform: translateX(100px);
+opacity:1;
+}
+}
+
+/* Animations */
+@keyframes glow{
+0%{ box-shadow:0 0 5px #1877F2; }
+50%{ box-shadow:0 0 20px #00ffff; }
+100%{ box-shadow:0 0 30px #0044cc; }
+}
+
+@keyframes glowText{
+from{ text-shadow:0 0 5px #00ffff; }
+to{ text-shadow:0 0 30px #00ffff; }
+}
+</style>
+</head>
+
+<body>
+
+<img src="index.jpg" alt="profile" class="profile-img">
+
+<header>
+<h1>Bazezew Agegnehu</h1>
+<p>Computer Science Student | Web Programming</p>
+</header>
+
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+<h2>About Me</h2>
+
+<img src="baz.jpg" alt="profile" class="profile-img about-img">
+
+<p>
+My name is <b>Bazezew Agegnehu</b>. I am a student in the 
+<b>Computer Science Department</b>. I am interested in 
+web development and programming. I am currently learning 
+HTML, CSS and JavaScript.
+</p>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<ul>
+<li>HTML</li>
+<li>CSS</li>
+<li>JavaScript</li>
+<li>Problem Solving</li>
+</ul>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+  <img src="birr.jpg" alt="profile" class="project-img">
+<ul>
+<li>Personal Portfolio Website</li>
+<li>Banking Management System</li>
+<li>Simple Calculator</li>
+</ul>
+
+<div class="button-box">
+<input type="checkbox" id="toggle">
+<label for="toggle">Click Me</label>
+
+<p class="message">
+Welcome to Bazezew Agegnehu's Portfolio Website!
+</p>
+</div>
+
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<p>Email: agegnehubaze@gmail.com</p>
+<p>Phone: 0921249066</p>
+</section>
+
+<footer>
+<p>© 2026 Bazezew Agegnehu</p>
+</footer>
+
+</body>
+</html>
